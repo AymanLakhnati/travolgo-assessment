@@ -1,0 +1,61 @@
+id,label,reason
+1,unsupported,invented dontcare
+2,unsupported,type never requested
+3,debatable,generic 'hotel' wording
+4,unsupported,type never requested
+5,debatable,tentative acceptance of offered hotel
+6,unsupported,invented dontcare
+7,unsupported,invented value
+8,debatable,generic 'hotel' wording
+9,unsupported,invented dontcare
+10,unsupported,invented dontcare
+11,debatable,word inside a hotel name
+12,debatable,generic 'hotel' wording
+13,debatable,generic 'hotel' wording
+14,supported_label_gap,indifference stated in answer to question
+15,supported_label_gap,indifference stated in answer to question
+16,unsupported,"offered hotel's attribute, not requested"
+17,unsupported,invented dontcare
+18,unsupported,type never requested
+19,unsupported,type never requested
+20,unsupported,"offered hotel's attribute, not requested"
+21,unsupported,"offered hotel's attribute, not requested"
+22,unsupported,"offered hotel's attribute, not requested"
+23,unsupported,"offered hotel's attribute, not requested"
+24,unsupported,invented dontcare
+25,unsupported,invented dontcare
+26,debatable,generic 'hotel' wording
+27,debatable,generic 'hotel' wording
+28,unsupported,invented value
+29,unsupported,"offered hotel's attribute, not requested"
+30,debatable,implicit indifference
+31,unsupported,invented value
+32,supported_label_gap,user stated it
+33,debatable,word inside a hotel name
+34,unsupported,invented dontcare
+35,unsupported,invented dontcare
+36,unsupported,invented dontcare
+37,unsupported,invented dontcare
+38,unsupported,invented dontcare
+39,unsupported,invented dontcare
+40,unsupported,invented dontcare
+41,unsupported,invented dontcare
+42,unsupported,invented dontcare
+43,debatable,generic 'hotel' wording
+44,unsupported,"offered hotel's attribute, not requested"
+45,unsupported,"offered hotel's attribute, not requested"
+46,unsupported,"offered hotel's attribute, not requested"
+47,unsupported,invented dontcare
+48,debatable,word inside a hotel name
+49,unsupported,"offered hotel's attribute, not requested"
+50,unsupported,"offered hotel's attribute, not requested"
+51,unsupported,type never requested
+52,unsupported,invented dontcare
+53,debatable,word inside a hotel name
+54,unsupported,"offered hotel's attribute, not requested"
+55,unsupported,invented dontcare
+56,unsupported,invented value
+57,unsupported,offered hotel not accepted
+58,unsupported,invented dontcare
+59,unsupported,"offered hotel's attribute, not requested"
+60,unsupported,type never requested

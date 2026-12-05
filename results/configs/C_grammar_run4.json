@@ -1,0 +1,49 @@
+{
+  "config_hash": "5f416f18dbfec1a5",
+  "condition": "C_grammar",
+  "run": 4,
+  "seed": 404,
+  "sampling": {
+    "top_k": 20,
+    "top_p": 0.8,
+    "min_p": 0.0,
+    "typical_p": 1.0,
+    "repeat_penalty": 1.0,
+    "presence_penalty": 0.0,
+    "frequency_penalty": 0.0,
+    "max_tokens": 160,
+    "cache_prompt": true,
+    "temperature": 0.7,
+    "seed": 404
+  },
+  "grammar_sha256": "8742dcfde43bc80e88c8000923a48bf8166d19968610fe4ce1023d4822cdfbd0",
+  "prompt_sha256": "2649bb688a02974a430568451be2fd0ec4714e3d99f9060e7630e16f8d071b63",
+  "eval_data_sha256": "86165ae9bda87988a0c36ac5cc239078680b306becfe52c396507f1f8c85cd94",
+  "server_args": [
+    "-ngl",
+    "99",
+    "-c",
+    "4096",
+    "--parallel",
+    "1",
+    "--threads",
+    "6"
+  ],
+  "model": {
+    "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+    "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "license": "Apache-2.0"
+  },
+  "runtime": {
+    "engine": "llama.cpp",
+    "tag": "b5046",
+    "commit": "74d4f5b041ad837153b0e90fc864b8290e01d8d5",
+    "license": "MIT",
+    "downloads": {
+      "llama-b5046-bin-win-cuda-cu11.7-x64.zip": "4bcca006a07b6122f18dd832077537bcca698b721c1be29a238b3dabf62d96bc",
+      "cudart-llama-bin-win-cu11.7-x64.zip": "e7072996188af75406b8d34d1948188d9b2d430851b4adb83424bbe0fcd8c785"
+    }
+  }
+}

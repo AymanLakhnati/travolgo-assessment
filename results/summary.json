@@ -1,0 +1,1340 @@
+{
+ "approaches": {
+  "always_empty": {
+   "jga": 0.002506,
+   "jga_correct": 1,
+   "mean_slot_accuracy": 0.520551,
+   "n_turns": 399,
+   "parse_failures": 0,
+   "per_slot": {
+    "hotel-area": {
+     "accuracy": 0.493734,
+     "active_accuracy": 0.0,
+     "false_fill": 0,
+     "missed": 202,
+     "support": 202,
+     "wrong_value": 0
+    },
+    "hotel-bookday": {
+     "accuracy": 0.593985,
+     "active_accuracy": 0.0,
+     "false_fill": 0,
+     "missed": 162,
+     "support": 162,
+     "wrong_value": 0
+    },
+    "hotel-bookpeople": {
+     "accuracy": 0.614035,
+     "active_accuracy": 0.0,
+     "false_fill": 0,
+     "missed": 154,
+     "support": 154,
+     "wrong_value": 0
+    },
+    "hotel-bookstay": {
+     "accuracy": 0.596491,
+     "active_accuracy": 0.0,
+     "false_fill": 0,
+     "missed": 161,
+     "support": 161,
+     "wrong_value": 0
+    },
+    "hotel-internet": {
+     "accuracy": 0.561404,
+     "active_accuracy": 0.0,
+     "false_fill": 0,
+     "missed": 175,
+     "support": 175,
+     "wrong_value": 0
+    },
+    "hotel-name": {
+     "accuracy": 0.533835,
+     "active_accuracy": 0.0,
+     "false_fill": 0,
+     "missed": 186,
+     "support": 186,
+     "wrong_value": 0
+    },
+    "hotel-parking": {
+     "accuracy": 0.548872,
+     "active_accuracy": 0.0,
+     "false_fill": 0,
+     "missed": 180,
+     "support": 180,
+     "wrong_value": 0
+    },
+    "hotel-pricerange": {
+     "accuracy": 0.39599,
+     "active_accuracy": 0.0,
+     "false_fill": 0,
+     "missed": 241,
+     "support": 241,
+     "wrong_value": 0
+    },
+    "hotel-stars": {
+     "accuracy": 0.45614,
+     "active_accuracy": 0.0,
+     "false_fill": 0,
+     "missed": 217,
+     "support": 217,
+     "wrong_value": 0
+    },
+    "hotel-type": {
+     "accuracy": 0.411028,
+     "active_accuracy": 0.0,
+     "false_fill": 0,
+     "missed": 235,
+     "support": 235,
+     "wrong_value": 0
+    }
+   }
+  },
+  "baseline_rules": {
+   "cost": {
+    "api_charge_usd_per_turn": 0.0,
+    "assumed_total_w": 45.0,
+    "energy_wh_per_turn": 1.9e-05,
+    "estimated_electricity_usd_per_million_turns": 0.002775,
+    "estimated_electricity_usd_per_turn": 0.0
+   },
+   "excluded_duplicate_turns": 6,
+   "jga": 0.491228,
+   "jga_ci": {
+    "ci95": [
+     0.408627,
+     0.577119
+    ],
+    "dialogues": 71,
+    "estimate": 0.491228,
+    "turns": 399
+   },
+   "jga_correct": 196,
+   "jga_excluding_train_duplicates": 0.48855,
+   "latency": {
+    "mean_s": 0.00148,
+    "median_s": 0.001329,
+    "n": 399,
+    "p95_s": 0.003244,
+    "total_s": 0.590541
+   },
+   "mean_slot_accuracy": 0.92406,
+   "n_turns": 399,
+   "parse_failures": 0,
+   "per_slot": {
+    "hotel-area": {
+     "accuracy": 0.884712,
+     "active_accuracy": 0.881188,
+     "false_fill": 22,
+     "missed": 21,
+     "support": 202,
+     "wrong_value": 3
+    },
+    "hotel-bookday": {
+     "accuracy": 0.987469,
+     "active_accuracy": 0.981481,
+     "false_fill": 2,
+     "missed": 0,
+     "support": 162,
+     "wrong_value": 3
+    },
+    "hotel-bookpeople": {
+     "accuracy": 0.9599,
+     "active_accuracy": 0.915584,
+     "false_fill": 3,
+     "missed": 8,
+     "support": 154,
+     "wrong_value": 5
+    },
+    "hotel-bookstay": {
+     "accuracy": 0.987469,
+     "active_accuracy": 0.981366,
+     "false_fill": 2,
+     "missed": 0,
+     "support": 161,
+     "wrong_value": 3
+    },
+    "hotel-internet": {
+     "accuracy": 0.952381,
+     "active_accuracy": 0.948571,
+     "false_fill": 10,
+     "missed": 3,
+     "support": 175,
+     "wrong_value": 6
+    },
+    "hotel-name": {
+     "accuracy": 0.884712,
+     "active_accuracy": 0.88172,
+     "false_fill": 24,
+     "missed": 19,
+     "support": 186,
+     "wrong_value": 3
+    },
+    "hotel-parking": {
+     "accuracy": 0.964912,
+     "active_accuracy": 0.95,
+     "false_fill": 5,
+     "missed": 3,
+     "support": 180,
+     "wrong_value": 6
+    },
+    "hotel-pricerange": {
+     "accuracy": 0.957393,
+     "active_accuracy": 0.929461,
+     "false_fill": 0,
+     "missed": 17,
+     "support": 241,
+     "wrong_value": 0
+    },
+    "hotel-stars": {
+     "accuracy": 0.902256,
+     "active_accuracy": 0.83871,
+     "false_fill": 4,
+     "missed": 34,
+     "support": 217,
+     "wrong_value": 1
+    },
+    "hotel-type": {
+     "accuracy": 0.759398,
+     "active_accuracy": 0.706383,
+     "false_fill": 27,
+     "missed": 56,
+     "support": 235,
+     "wrong_value": 13
+    }
+   }
+  },
+  "llm": {
+   "cost": {
+    "api_charge_usd_per_turn": 0.0,
+    "assumed_total_w": 78.989506,
+    "energy_wh_per_turn": 0.016998,
+    "estimated_electricity_usd_per_million_turns": 2.549668,
+    "estimated_electricity_usd_per_turn": 3e-06
+   },
+   "excluded_duplicate_turns": 6,
+   "jga": 0.165414,
+   "jga_ci": {
+    "ci95": [
+     0.125943,
+     0.21025
+    ],
+    "dialogues": 71,
+    "estimate": 0.165414,
+    "turns": 399
+   },
+   "jga_correct": 66,
+   "jga_excluding_train_duplicates": 0.157761,
+   "latency": {
+    "mean_s": 0.774686,
+    "median_s": 0.7744,
+    "n": 399,
+    "p95_s": 1.37686,
+    "total_s": 309.0996
+   },
+   "lenient_parser_jga": 0.165414,
+   "mean_slot_accuracy": 0.734085,
+   "n_turns": 399,
+   "parse_failure_reasons": {
+    "duplicate key": 2,
+    "unknown key": 10
+   },
+   "parse_failures": 12,
+   "per_slot": {
+    "hotel-area": {
+     "accuracy": 0.536341,
+     "active_accuracy": 0.366337,
+     "false_fill": 49,
+     "missed": 119,
+     "support": 202,
+     "wrong_value": 5
+    },
+    "hotel-bookday": {
+     "accuracy": 0.862155,
+     "active_accuracy": 0.808642,
+     "false_fill": 17,
+     "missed": 14,
+     "support": 162,
+     "wrong_value": 12
+    },
+    "hotel-bookpeople": {
+     "accuracy": 0.874687,
+     "active_accuracy": 0.902597,
+     "false_fill": 28,
+     "missed": 6,
+     "support": 154,
+     "wrong_value": 4
+    },
+    "hotel-bookstay": {
+     "accuracy": 0.859649,
+     "active_accuracy": 0.826087,
+     "false_fill": 21,
+     "missed": 20,
+     "support": 161,
+     "wrong_value": 3
+    },
+    "hotel-internet": {
+     "accuracy": 0.764411,
+     "active_accuracy": 0.594286,
+     "false_fill": 18,
+     "missed": 45,
+     "support": 175,
+     "wrong_value": 19
+    },
+    "hotel-name": {
+     "accuracy": 0.701754,
+     "active_accuracy": 0.650538,
+     "false_fill": 50,
+     "missed": 44,
+     "support": 186,
+     "wrong_value": 13
+    },
+    "hotel-parking": {
+     "accuracy": 0.729323,
+     "active_accuracy": 0.55,
+     "false_fill": 19,
+     "missed": 45,
+     "support": 180,
+     "wrong_value": 32
+    },
+    "hotel-pricerange": {
+     "accuracy": 0.681704,
+     "active_accuracy": 0.775934,
+     "false_fill": 70,
+     "missed": 34,
+     "support": 241,
+     "wrong_value": 11
+    },
+    "hotel-stars": {
+     "accuracy": 0.739348,
+     "active_accuracy": 0.691244,
+     "false_fill": 33,
+     "missed": 51,
+     "support": 217,
+     "wrong_value": 8
+    },
+    "hotel-type": {
+     "accuracy": 0.591479,
+     "active_accuracy": 0.731915,
+     "false_fill": 96,
+     "missed": 52,
+     "support": 235,
+     "wrong_value": 3
+    }
+   },
+   "tokens": {
+    "completion_tokens": 27.363409,
+    "prompt_tokens": 701.676692,
+    "prompt_tokens_evaluated": 140.466165
+   }
+  }
+ },
+ "audit": {
+  "estimated_unsupported_fills": 294.066667,
+  "estimated_unsupported_rate_per_absent_opportunity": 0.145578,
+  "estimated_unsupported_share_of_predicted_slots": 0.161486,
+  "grounding_check_flagged_by_label": {
+   "debatable": 2,
+   "supported_label_gap": 1,
+   "unsupported": 33
+  },
+  "grounding_check_precision_for_unsupported_within_sample": 0.916667,
+  "grounding_check_recall_on_unsupported": 0.75,
+  "labels": {
+   "debatable": 13,
+   "supported_label_gap": 3,
+   "unsupported": 44
+  },
+  "population_gold_absent_fills": 401,
+  "reasons": {
+   "generic 'hotel' wording": 7,
+   "implicit indifference": 1,
+   "indifference stated in answer to question": 2,
+   "invented dontcare": 20,
+   "invented value": 4,
+   "offered hotel not accepted": 1,
+   "offered hotel's attribute, not requested": 13,
+   "tentative acceptance of offered hotel": 1,
+   "type never requested": 6,
+   "user stated it": 1,
+   "word inside a hotel name": 4
+  },
+  "sampled": 60,
+  "unsupported_share_of_fills": 0.733333,
+  "unsupported_share_wilson95": [
+   0.609913,
+   0.828674
+  ]
+ },
+ "by_depth": {
+  "baseline_rules": {
+   "user turn 1": {
+    "jga": 0.746479,
+    "n": 71
+   },
+   "user turns 2-3": {
+    "jga": 0.560284,
+    "n": 141
+   },
+   "user turns 4-5": {
+    "jga": 0.4,
+    "n": 110
+   },
+   "user turns 6+": {
+    "jga": 0.25974,
+    "n": 77
+   }
+  },
+  "llm": {
+   "user turn 1": {
+    "jga": 0.549296,
+    "n": 71
+   },
+   "user turns 2-3": {
+    "jga": 0.120567,
+    "n": 141
+   },
+   "user turns 4-5": {
+    "jga": 0.081818,
+    "n": 110
+   },
+   "user turns 6+": {
+    "jga": 0.012987,
+    "n": 77
+   }
+  }
+ },
+ "catcher": {
+  "baseline_rules": {
+   "flagged": 25,
+   "gold_absent_fill": {
+    "fn": 95,
+    "fp": 21,
+    "positives": 99,
+    "precision": 0.16,
+    "recall": 0.040404,
+    "tp": 4
+   },
+   "if_flagged_slots_were_deleted": {
+    "correct_values_deleted": 12,
+    "gold_absent_fills_after": 95,
+    "gold_absent_fills_before": 99,
+    "jga_after": 0.478697,
+    "jga_before": 0.491228,
+    "mean_slot_accuracy_after": 0.922055,
+    "mean_slot_accuracy_before": 0.92406
+   },
+   "incorrect_fill": {
+    "fn": 129,
+    "fp": 12,
+    "positives": 142,
+    "precision": 0.52,
+    "recall": 0.091549,
+    "tp": 13
+   },
+   "parse_failures_excluded": 0,
+   "predicted_slots": 1851,
+   "turns_scored": 399
+  },
+  "llm": {
+   "flagged": 332,
+   "gold_absent_fill": {
+    "fn": 151,
+    "fp": 82,
+    "positives": 401,
+    "precision": 0.753012,
+    "recall": 0.623441,
+    "tp": 250
+   },
+   "if_flagged_slots_were_deleted": {
+    "correct_values_deleted": 19,
+    "gold_absent_fills_after": 151,
+    "gold_absent_fills_before": 401,
+    "jga_after": 0.238095,
+    "jga_before": 0.165414,
+    "mean_slot_accuracy_after": 0.79198,
+    "mean_slot_accuracy_before": 0.734085
+   },
+   "incorrect_fill": {
+    "fn": 198,
+    "fp": 19,
+    "positives": 511,
+    "precision": 0.942771,
+    "recall": 0.612524,
+    "tp": 313
+   },
+   "parse_failures_excluded": 12,
+   "predicted_slots": 1821,
+   "turns_scored": 387
+  }
+ },
+ "cost_assumptions": {
+  "api_charge_usd": 0.0,
+  "assumed_date": "2026-12-05",
+  "assumed_rest_of_system_w_llm": 35.0,
+  "assumed_system_w_baseline": 45.0,
+  "electricity_usd_per_kwh": 0.15
+ },
+ "data": {
+  "empty_gold_turns": 1,
+  "repeat_sample_dialogues": 69,
+  "repeat_sample_turns": 200,
+  "test_dialogues": 71,
+  "test_user_turns": 399
+ },
+ "fills": {
+  "baseline_rules": {
+   "absent_opportunities": 2077,
+   "fills": 99,
+   "parse_failures_excluded": 0,
+   "per_slot": {
+    "hotel-area": {
+     "absent_opportunities": 197,
+     "fills": 22,
+     "rate": 0.111675
+    },
+    "hotel-bookday": {
+     "absent_opportunities": 237,
+     "fills": 2,
+     "rate": 0.008439
+    },
+    "hotel-bookpeople": {
+     "absent_opportunities": 245,
+     "fills": 3,
+     "rate": 0.012245
+    },
+    "hotel-bookstay": {
+     "absent_opportunities": 238,
+     "fills": 2,
+     "rate": 0.008403
+    },
+    "hotel-internet": {
+     "absent_opportunities": 224,
+     "fills": 10,
+     "rate": 0.044643
+    },
+    "hotel-name": {
+     "absent_opportunities": 213,
+     "fills": 24,
+     "rate": 0.112676
+    },
+    "hotel-parking": {
+     "absent_opportunities": 219,
+     "fills": 5,
+     "rate": 0.022831
+    },
+    "hotel-pricerange": {
+     "absent_opportunities": 158,
+     "fills": 0,
+     "rate": 0.0
+    },
+    "hotel-stars": {
+     "absent_opportunities": 182,
+     "fills": 4,
+     "rate": 0.021978
+    },
+    "hotel-type": {
+     "absent_opportunities": 164,
+     "fills": 27,
+     "rate": 0.164634
+    }
+   },
+   "predicted_slots": 1851,
+   "rate_per_absent_opportunity": 0.047665,
+   "share_of_predicted_slots": 0.053485,
+   "turn_rate": 0.215539,
+   "turns_scored": 399,
+   "turns_with_fill": 86,
+   "without_type": {
+    "absent_opportunities": 1913,
+    "fills": 72,
+    "predicted_slots": 1645,
+    "rate_per_absent_opportunity": 0.037637,
+    "share_of_predicted_slots": 0.043769
+   }
+  },
+  "llm": {
+   "absent_opportunities": 2020,
+   "fills": 401,
+   "parse_failures_excluded": 12,
+   "per_slot": {
+    "hotel-area": {
+     "absent_opportunities": 189,
+     "fills": 49,
+     "rate": 0.259259
+    },
+    "hotel-bookday": {
+     "absent_opportunities": 230,
+     "fills": 17,
+     "rate": 0.073913
+    },
+    "hotel-bookpeople": {
+     "absent_opportunities": 238,
+     "fills": 28,
+     "rate": 0.117647
+    },
+    "hotel-bookstay": {
+     "absent_opportunities": 231,
+     "fills": 21,
+     "rate": 0.090909
+    },
+    "hotel-internet": {
+     "absent_opportunities": 219,
+     "fills": 18,
+     "rate": 0.082192
+    },
+    "hotel-name": {
+     "absent_opportunities": 209,
+     "fills": 50,
+     "rate": 0.239234
+    },
+    "hotel-parking": {
+     "absent_opportunities": 211,
+     "fills": 19,
+     "rate": 0.090047
+    },
+    "hotel-pricerange": {
+     "absent_opportunities": 155,
+     "fills": 70,
+     "rate": 0.451613
+    },
+    "hotel-stars": {
+     "absent_opportunities": 178,
+     "fills": 33,
+     "rate": 0.185393
+    },
+    "hotel-type": {
+     "absent_opportunities": 160,
+     "fills": 96,
+     "rate": 0.6
+    }
+   },
+   "predicted_slots": 1821,
+   "rate_per_absent_opportunity": 0.198515,
+   "share_of_predicted_slots": 0.220209,
+   "turn_rate": 0.55814,
+   "turns_scored": 387,
+   "turns_with_fill": 216,
+   "without_type": {
+    "absent_opportunities": 1860,
+    "fills": 305,
+    "predicted_slots": 1550,
+    "rate_per_absent_opportunity": 0.163978,
+    "share_of_predicted_slots": 0.196774
+   }
+  }
+ },
+ "grammar_order_diagnostic": {
+  "free_output_in_grammar_order": {
+   "free_correct": 160,
+   "free_jga": 0.237741,
+   "free_missed": 685,
+   "grammar_correct": 159,
+   "grammar_jga": 0.236256,
+   "grammar_missed": 687,
+   "outputs": 673
+  },
+  "free_output_out_of_grammar_order": {
+   "free_correct": 60,
+   "free_jga": 0.206186,
+   "free_missed": 263,
+   "grammar_correct": 2,
+   "grammar_jga": 0.006873,
+   "grammar_missed": 582,
+   "outputs": 291
+  }
+ },
+ "greedy_cache_diagnostic": {
+  "cache_reuse_differed": {
+   "raw_text_changed": 12,
+   "turns": 131
+  },
+  "same_cache_reuse_in_all_runs": {
+   "raw_text_changed": 0,
+   "turns": 69
+  }
+ },
+ "interventions": {
+  "B_greedy_minus_A_sampled_jga": {
+   "ci95": [
+    -0.002587,
+    0.033846
+   ],
+   "dialogues": 69,
+   "estimate": 0.015,
+   "turns": 200
+  },
+  "C_grammar_minus_A_sampled_jga": {
+   "ci95": [
+    -0.091837,
+    -0.031068
+   ],
+   "dialogues": 69,
+   "estimate": -0.059,
+   "turns": 200
+  }
+ },
+ "llm_minus_baseline_jga": {
+  "ci95": [
+   -0.401051,
+   -0.249984
+  ],
+  "dialogues": 71,
+  "estimate": -0.325815,
+  "turns": 399
+ },
+ "llm_predictions": 3199,
+ "model": {
+  "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+  "license": "Apache-2.0",
+  "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+  "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+  "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+ },
+ "power": {
+  "gpu_memory_max_mib": 1712.0,
+  "gpu_power_mean_w": 43.989506,
+  "samples": 243
+ },
+ "repeat": {
+  "A_sampled": {
+   "any_change_fraction": 0.765,
+   "baseline_jga_on_sample": 0.49,
+   "completion_tokens_mean": 26.302,
+   "fill": {
+    "absent_opportunities": 5144,
+    "fills": 792,
+    "parse_failures_excluded": 36,
+    "per_slot": {
+     "hotel-area": {
+      "absent_opportunities": 510,
+      "fills": 105,
+      "rate": 0.205882
+     },
+     "hotel-bookday": {
+      "absent_opportunities": 587,
+      "fills": 36,
+      "rate": 0.061329
+     },
+     "hotel-bookpeople": {
+      "absent_opportunities": 597,
+      "fills": 50,
+      "rate": 0.083752
+     },
+     "hotel-bookstay": {
+      "absent_opportunities": 577,
+      "fills": 35,
+      "rate": 0.060659
+     },
+     "hotel-internet": {
+      "absent_opportunities": 509,
+      "fills": 32,
+      "rate": 0.062868
+     },
+     "hotel-name": {
+      "absent_opportunities": 510,
+      "fills": 71,
+      "rate": 0.139216
+     },
+     "hotel-parking": {
+      "absent_opportunities": 575,
+      "fills": 39,
+      "rate": 0.067826
+     },
+     "hotel-pricerange": {
+      "absent_opportunities": 405,
+      "fills": 138,
+      "rate": 0.340741
+     },
+     "hotel-stars": {
+      "absent_opportunities": 467,
+      "fills": 76,
+      "rate": 0.162741
+     },
+     "hotel-type": {
+      "absent_opportunities": 407,
+      "fills": 210,
+      "rate": 0.515971
+     }
+    },
+    "predicted_slots": 4340,
+    "rate_per_absent_opportunity": 0.153966,
+    "share_of_predicted_slots": 0.182488,
+    "turn_rate": 0.469917,
+    "turns_scored": 964,
+    "turns_with_fill": 453,
+    "without_type": {
+     "absent_opportunities": 4737,
+     "fills": 582,
+     "predicted_slots": 3678,
+     "rate_per_absent_opportunity": 0.122863,
+     "share_of_predicted_slots": 0.158238
+    }
+   },
+   "jga_max": 0.23,
+   "jga_mean": 0.22,
+   "jga_min": 0.195,
+   "key_order": {
+    "not_in_grammar_order": 291,
+    "parsed_outputs": 964,
+    "share_not_in_grammar_order": 0.301867
+   },
+   "latency": {
+    "mean_s": 0.757864,
+    "median_s": 0.7271,
+    "n": 1000,
+    "p95_s": 1.414825,
+    "total_s": 757.8644
+   },
+   "lenient_parser": {
+    "any_change_fraction": 0.78,
+    "jga_mean": 0.22,
+    "pairwise_disagreement": 0.577,
+    "per_run_jga": [
+     0.195,
+     0.23,
+     0.225,
+     0.22,
+     0.23
+    ],
+    "per_run_parse_failures": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "turns_with_any_change": 156
+   },
+   "n_runs": 5,
+   "n_turns": 200,
+   "pairwise_disagreement": 0.5605,
+   "parse_failure_reasons": {
+    "duplicate key": 6,
+    "unknown key": 30
+   },
+   "parsed_in_all_runs": {
+    "any_change_fraction": 0.771277,
+    "n_turns": 188,
+    "pairwise_disagreement": 0.561702,
+    "turns_with_any_change": 145
+   },
+   "per_run_jga": [
+    0.195,
+    0.23,
+    0.225,
+    0.22,
+    0.23
+   ],
+   "per_run_parse_failures": [
+    7,
+    6,
+    7,
+    7,
+    9
+   ],
+   "per_slot_any_change": {
+    "hotel-area": 74,
+    "hotel-bookday": 33,
+    "hotel-bookpeople": 35,
+    "hotel-bookstay": 39,
+    "hotel-internet": 49,
+    "hotel-name": 74,
+    "hotel-parking": 50,
+    "hotel-pricerange": 63,
+    "hotel-stars": 60,
+    "hotel-type": 72
+   },
+   "raw_text_change_fraction": 0.81,
+   "slot_errors": {
+    "false_fill": 792,
+    "missed": 948,
+    "parsed_outputs": 964,
+    "predicted_slots": 4340,
+    "predicted_slots_per_output": 4.502075,
+    "wrong_value": 241
+   },
+   "turns_with_any_change": 153,
+   "turns_with_raw_text_change": 162
+  },
+  "B_greedy": {
+   "any_change_fraction": 0.055,
+   "baseline_jga_on_sample": 0.49,
+   "completion_tokens_mean": 26.634,
+   "fill": {
+    "absent_opportunities": 5115,
+    "fills": 773,
+    "parse_failures_excluded": 40,
+    "per_slot": {
+     "hotel-area": {
+      "absent_opportunities": 505,
+      "fills": 85,
+      "rate": 0.168317
+     },
+     "hotel-bookday": {
+      "absent_opportunities": 585,
+      "fills": 47,
+      "rate": 0.080342
+     },
+     "hotel-bookpeople": {
+      "absent_opportunities": 595,
+      "fills": 62,
+      "rate": 0.104202
+     },
+     "hotel-bookstay": {
+      "absent_opportunities": 575,
+      "fills": 37,
+      "rate": 0.064348
+     },
+     "hotel-internet": {
+      "absent_opportunities": 505,
+      "fills": 30,
+      "rate": 0.059406
+     },
+     "hotel-name": {
+      "absent_opportunities": 510,
+      "fills": 47,
+      "rate": 0.092157
+     },
+     "hotel-parking": {
+      "absent_opportunities": 570,
+      "fills": 35,
+      "rate": 0.061404
+     },
+     "hotel-pricerange": {
+      "absent_opportunities": 400,
+      "fills": 140,
+      "rate": 0.35
+     },
+     "hotel-stars": {
+      "absent_opportunities": 465,
+      "fills": 75,
+      "rate": 0.16129
+     },
+     "hotel-type": {
+      "absent_opportunities": 405,
+      "fills": 215,
+      "rate": 0.530864
+     }
+    },
+    "predicted_slots": 4395,
+    "rate_per_absent_opportunity": 0.151124,
+    "share_of_predicted_slots": 0.175882,
+    "turn_rate": 0.453125,
+    "turns_scored": 960,
+    "turns_with_fill": 435,
+    "without_type": {
+     "absent_opportunities": 4710,
+     "fills": 558,
+     "predicted_slots": 3695,
+     "rate_per_absent_opportunity": 0.118471,
+     "share_of_predicted_slots": 0.151015
+    }
+   },
+   "jga_max": 0.235,
+   "jga_mean": 0.235,
+   "jga_min": 0.235,
+   "key_order": {
+    "not_in_grammar_order": 291,
+    "parsed_outputs": 960,
+    "share_not_in_grammar_order": 0.303125
+   },
+   "latency": {
+    "mean_s": 0.764088,
+    "median_s": 0.74185,
+    "n": 1000,
+    "p95_s": 1.408735,
+    "total_s": 764.0881
+   },
+   "lenient_parser": {
+    "any_change_fraction": 0.055,
+    "jga_mean": 0.235,
+    "pairwise_disagreement": 0.024,
+    "per_run_jga": [
+     0.235,
+     0.235,
+     0.235,
+     0.235,
+     0.235
+    ],
+    "per_run_parse_failures": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "turns_with_any_change": 11
+   },
+   "n_runs": 5,
+   "n_turns": 200,
+   "pairwise_disagreement": 0.024,
+   "parse_failure_reasons": {
+    "duplicate key": 10,
+    "unknown key": 30
+   },
+   "parsed_in_all_runs": {
+    "any_change_fraction": 0.057292,
+    "n_turns": 192,
+    "pairwise_disagreement": 0.025,
+    "turns_with_any_change": 11
+   },
+   "per_run_jga": [
+    0.235,
+    0.235,
+    0.235,
+    0.235,
+    0.235
+   ],
+   "per_run_parse_failures": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "per_slot_any_change": {
+    "hotel-area": 0,
+    "hotel-bookday": 1,
+    "hotel-bookpeople": 1,
+    "hotel-bookstay": 1,
+    "hotel-internet": 2,
+    "hotel-name": 6,
+    "hotel-parking": 1,
+    "hotel-pricerange": 0,
+    "hotel-stars": 2,
+    "hotel-type": 2
+   },
+   "raw_text_change_fraction": 0.06,
+   "slot_errors": {
+    "false_fill": 773,
+    "missed": 863,
+    "parsed_outputs": 960,
+    "predicted_slots": 4395,
+    "predicted_slots_per_output": 4.578125,
+    "wrong_value": 223
+   },
+   "turns_with_any_change": 11,
+   "turns_with_raw_text_change": 12
+  },
+  "C_grammar": {
+   "any_change_fraction": 0.81,
+   "baseline_jga_on_sample": 0.49,
+   "completion_tokens_mean": 26.106,
+   "fill": {
+    "absent_opportunities": 5280,
+    "fills": 1150,
+    "parse_failures_excluded": 0,
+    "per_slot": {
+     "hotel-area": {
+      "absent_opportunities": 525,
+      "fills": 82,
+      "rate": 0.15619
+     },
+     "hotel-bookday": {
+      "absent_opportunities": 600,
+      "fills": 127,
+      "rate": 0.211667
+     },
+     "hotel-bookpeople": {
+      "absent_opportunities": 610,
+      "fills": 184,
+      "rate": 0.301639
+     },
+     "hotel-bookstay": {
+      "absent_opportunities": 590,
+      "fills": 164,
+      "rate": 0.277966
+     },
+     "hotel-internet": {
+      "absent_opportunities": 520,
+      "fills": 26,
+      "rate": 0.05
+     },
+     "hotel-name": {
+      "absent_opportunities": 520,
+      "fills": 151,
+      "rate": 0.290385
+     },
+     "hotel-parking": {
+      "absent_opportunities": 600,
+      "fills": 29,
+      "rate": 0.048333
+     },
+     "hotel-pricerange": {
+      "absent_opportunities": 415,
+      "fills": 119,
+      "rate": 0.286747
+     },
+     "hotel-stars": {
+      "absent_opportunities": 475,
+      "fills": 64,
+      "rate": 0.134737
+     },
+     "hotel-type": {
+      "absent_opportunities": 425,
+      "fills": 204,
+      "rate": 0.48
+     }
+    },
+    "predicted_slots": 4533,
+    "rate_per_absent_opportunity": 0.217803,
+    "share_of_predicted_slots": 0.253695,
+    "turn_rate": 0.537,
+    "turns_scored": 1000,
+    "turns_with_fill": 537,
+    "without_type": {
+     "absent_opportunities": 4855,
+     "fills": 946,
+     "predicted_slots": 3894,
+     "rate_per_absent_opportunity": 0.194851,
+     "share_of_predicted_slots": 0.242938
+    }
+   },
+   "jga_max": 0.18,
+   "jga_mean": 0.161,
+   "jga_min": 0.145,
+   "key_order": {
+    "not_in_grammar_order": 0,
+    "parsed_outputs": 1000,
+    "share_not_in_grammar_order": 0.0
+   },
+   "latency": {
+    "mean_s": 0.772927,
+    "median_s": 0.7389,
+    "n": 1000,
+    "p95_s": 1.393825,
+    "total_s": 772.9271
+   },
+   "lenient_parser": {
+    "any_change_fraction": 0.81,
+    "jga_mean": 0.161,
+    "pairwise_disagreement": 0.6255,
+    "per_run_jga": [
+     0.145,
+     0.18,
+     0.16,
+     0.16,
+     0.16
+    ],
+    "per_run_parse_failures": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "turns_with_any_change": 162
+   },
+   "n_runs": 5,
+   "n_turns": 200,
+   "pairwise_disagreement": 0.6255,
+   "parse_failure_reasons": {},
+   "parsed_in_all_runs": {
+    "any_change_fraction": 0.81,
+    "n_turns": 200,
+    "pairwise_disagreement": 0.6255,
+    "turns_with_any_change": 162
+   },
+   "per_run_jga": [
+    0.145,
+    0.18,
+    0.16,
+    0.16,
+    0.16
+   ],
+   "per_run_parse_failures": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "per_slot_any_change": {
+    "hotel-area": 79,
+    "hotel-bookday": 60,
+    "hotel-bookpeople": 44,
+    "hotel-bookstay": 51,
+    "hotel-internet": 51,
+    "hotel-name": 89,
+    "hotel-parking": 46,
+    "hotel-pricerange": 74,
+    "hotel-stars": 65,
+    "hotel-type": 76
+   },
+   "raw_text_change_fraction": 0.81,
+   "slot_errors": {
+    "false_fill": 1150,
+    "missed": 1337,
+    "parsed_outputs": 1000,
+    "predicted_slots": 4533,
+    "predicted_slots_per_output": 4.533,
+    "wrong_value": 236
+   },
+   "turns_with_any_change": 162,
+   "turns_with_raw_text_change": 162
+  }
+ },
+ "run_ids": [
+  "A_sampled-run1-seed101-6d79cb8123aa76de",
+  "A_sampled-run2-seed202-9a93360eac05e5fb",
+  "A_sampled-run3-seed303-95890e50f2303cb0",
+  "A_sampled-run4-seed404-2e890b2cc41f22d4",
+  "A_sampled-run5-seed505-f7570e130cb99963",
+  "B_greedy-run1-seed101-ab6bad66350c5ca5",
+  "B_greedy-run2-seed202-86d3f67998684a1a",
+  "B_greedy-run3-seed303-8ffb52c1e8e2e44e",
+  "B_greedy-run4-seed404-8b6f6be4c44cec16",
+  "B_greedy-run5-seed505-125a8504ec6ebe67",
+  "C_grammar-run1-seed101-f1e861bc592ddcb1",
+  "C_grammar-run2-seed202-986efb3b3fbbed83",
+  "C_grammar-run3-seed303-69629cc8822a61b5",
+  "C_grammar-run4-seed404-5f416f18dbfec1a5",
+  "C_grammar-run5-seed505-636a80bfd9e50e1a"
+ ],
+ "run_window_utc": [
+  "2026-12-05T10:54:44Z",
+  "2026-12-05T11:35:39Z"
+ ],
+ "runtime": {
+  "commit": "74d4f5b041ad837153b0e90fc864b8290e01d8d5",
+  "downloads": {
+   "cudart-llama-bin-win-cu11.7-x64.zip": "e7072996188af75406b8d34d1948188d9b2d430851b4adb83424bbe0fcd8c785",
+   "llama-b5046-bin-win-cuda-cu11.7-x64.zip": "4bcca006a07b6122f18dd832077537bcca698b721c1be29a238b3dabf62d96bc"
+  },
+  "engine": "llama.cpp",
+  "license": "MIT",
+  "tag": "b5046"
+ },
+ "summed_request_latency_min": 40.844367,
+ "transitions": {
+  "baseline_rules": {
+   "carried": {
+    "accuracy": 0.901849,
+    "correct": 1268,
+    "dropped": 105,
+    "dropped_by_slot": {
+     "hotel-area": 14,
+     "hotel-bookpeople": 5,
+     "hotel-internet": 2,
+     "hotel-name": 8,
+     "hotel-parking": 2,
+     "hotel-pricerange": 11,
+     "hotel-stars": 25,
+     "hotel-type": 38
+    },
+    "n": 1406,
+    "wrong_value": 33
+   },
+   "changed": {
+    "accuracy": 0.862069,
+    "correct": 50,
+    "dropped": 3,
+    "dropped_by_slot": {
+     "hotel-area": 1,
+     "hotel-name": 1,
+     "hotel-pricerange": 1
+    },
+    "n": 58,
+    "wrong_value": 5
+   },
+   "never": {
+    "accuracy": 0.953623,
+    "correct": 1974,
+    "dropped": 0,
+    "dropped_by_slot": {},
+    "n": 2070,
+    "wrong_value": 0
+   },
+   "new": {
+    "accuracy": 0.870824,
+    "correct": 391,
+    "dropped": 53,
+    "dropped_by_slot": {
+     "hotel-area": 6,
+     "hotel-bookpeople": 3,
+     "hotel-internet": 1,
+     "hotel-name": 10,
+     "hotel-parking": 1,
+     "hotel-pricerange": 5,
+     "hotel-stars": 9,
+     "hotel-type": 18
+    },
+    "n": 449,
+    "wrong_value": 5
+   },
+   "removed": {
+    "accuracy": 0.571429,
+    "correct": 4,
+    "dropped": 0,
+    "dropped_by_slot": {},
+    "n": 7,
+    "wrong_value": 0
+   }
+  },
+  "llm": {
+   "carried": {
+    "accuracy": 0.631579,
+    "correct": 888,
+    "dropped": 374,
+    "dropped_by_slot": {
+     "hotel-area": 111,
+     "hotel-bookday": 12,
+     "hotel-bookpeople": 6,
+     "hotel-bookstay": 17,
+     "hotel-internet": 43,
+     "hotel-name": 27,
+     "hotel-parking": 44,
+     "hotel-pricerange": 30,
+     "hotel-stars": 48,
+     "hotel-type": 36
+    },
+    "n": 1406,
+    "wrong_value": 82
+   },
+   "changed": {
+    "accuracy": 0.844828,
+    "correct": 49,
+    "dropped": 1,
+    "dropped_by_slot": {
+     "hotel-bookstay": 1
+    },
+    "n": 58,
+    "wrong_value": 7
+   },
+   "never": {
+    "accuracy": 0.781159,
+    "correct": 1617,
+    "dropped": 0,
+    "dropped_by_slot": {},
+    "n": 2070,
+    "wrong_value": 0
+   },
+   "new": {
+    "accuracy": 0.830735,
+    "correct": 373,
+    "dropped": 55,
+    "dropped_by_slot": {
+     "hotel-area": 8,
+     "hotel-bookday": 2,
+     "hotel-bookstay": 2,
+     "hotel-internet": 2,
+     "hotel-name": 17,
+     "hotel-parking": 1,
+     "hotel-pricerange": 4,
+     "hotel-stars": 3,
+     "hotel-type": 16
+    },
+    "n": 449,
+    "wrong_value": 21
+   },
+   "removed": {
+    "accuracy": 0.285714,
+    "correct": 2,
+    "dropped": 0,
+    "dropped_by_slot": {},
+    "n": 7,
+    "wrong_value": 0
+   }
+  }
+ }
+}

@@ -29,6 +29,7 @@ from travolgo.llm import (LlamaServer, append_row, config_hash, file_sha256, loa
 from travolgo.prompt import build_grammar  # noqa: E402
 
 LOG = ROOT / "logs" / "experiment_log.md"
+RESULTS = ROOT / "results"
 HEARTBEAT_SECONDS = 300
 
 
@@ -105,18 +106,25 @@ def preflight(server: LlamaServer) -> None:
         "grammar_compact": sum(": " not in r["raw"] and "\n" not in r["raw"] for r in constrained),
         "grammar_example": constrained[-1]["raw"],
     }
-    (ROOT / "results").mkdir(exist_ok=True)
-    (ROOT / "results" / "preflight.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    RESULTS.mkdir(parents=True, exist_ok=True)
+    (RESULTS / "preflight.json").write_text(json.dumps(result, indent=2) + "\n",
+                                            encoding="utf-8", newline="\n")
     log(f"preflight (dev only): {json.dumps(result)}")
 
 
 def main() -> None:
+    global LOG, RESULTS
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--runtime", required=True, type=Path)
     parser.add_argument("--port", type=int, default=8151)
     parser.add_argument("--preflight", action="store_true")
     parser.add_argument("--limit", type=int, help="stop after this many new predictions")
+    parser.add_argument("--fresh-dir", type=Path,
+                        help="write predictions, configs and log here instead of over the checked-in results")
     args = parser.parse_args()
+    if args.fresh_dir:
+        RESULTS = args.fresh_dir.resolve()
+        LOG = RESULTS / "experiment_log.md"
 
     data_path = ROOT / "data" / "eval" / "test_hotel.jsonl"
     turns = {t["key"]: t for t in read_jsonl(data_path)}
@@ -135,12 +143,12 @@ def main() -> None:
         for condition, run, seed in E.run_plan():
             config = build_config(condition, run, seed, data_sha)
             digest = config_hash(config)
-            target = ROOT / "results" / "predictions" / f"{condition}_run{run}.jsonl"
+            target = RESULTS / "predictions" / f"{condition}_run{run}.jsonl"
             done = load_done(target, digest)
             keys = E.keys_for(condition, run, list(turns), sample)
             if set(done) - set(keys):
                 raise SystemExit(f"{target.name} holds keys that are not in its plan")
-            config_path = ROOT / "results" / "configs" / f"{condition}_run{run}.json"
+            config_path = RESULTS / "configs" / f"{condition}_run{run}.json"
             config_path.parent.mkdir(parents=True, exist_ok=True)
             config_path.write_text(json.dumps({"config_hash": digest, **config}, indent=2) + "\n",
                                    encoding="utf-8", newline="\n")
@@ -149,7 +157,7 @@ def main() -> None:
 
         log(f"START session: {done_before}/{total} already saved; model={E.MODEL['file']} "
             f"runtime=llama.cpp {E.RUNTIME['tag']} cuda-cu11.7 parallel=1 host={platform.system()}")
-        power = PowerSampler(ROOT / "results" / "power_samples.csv")
+        power = PowerSampler(RESULTS / "power_samples.csv")
         power.start()
         started = last_beat = time.time()
         made, recent = 0, []

@@ -5,6 +5,7 @@ writes one compact JSON object that holds the constraints known so far.
 """
 
 import json
+import re
 
 from .schema import CATEGORICAL, SHORT_TO_SLOT, SLOTS
 
@@ -63,8 +64,8 @@ def parse_output(raw: str) -> dict | None:
     """
     text = (raw or "").strip()
     if text.startswith("```"):
-        text = text.split("\n", 1)[1] if "\n" in text else ""
-        text = text.rsplit("```", 1)[0].strip()
+        fenced = re.fullmatch(r"```[A-Za-z]*\n(.*?)\n?```", text, flags=re.DOTALL)
+        text = fenced.group(1).strip() if fenced else ""
     try:
         data = json.loads(text, object_pairs_hook=_no_duplicate_keys)
     except (json.JSONDecodeError, ValueError, RecursionError):

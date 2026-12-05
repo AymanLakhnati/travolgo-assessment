@@ -1,0 +1,20 @@
+[
+ {
+  "dialogue_id": "TINY0004.json",
+  "services": ["hotel"],
+  "turns": [
+   {"turn_id": "0", "speaker": "USER", "utterance": "I want a guesthouse with parking.", "frames": [
+    {"service": "hotel", "slots": [], "state": {"active_intent": "find_hotel", "requested_slots": [], "slot_values": {"hotel-type": ["guesthouse"], "hotel-parking": ["yes"]}}}
+   ]},
+   {"turn_id": "1", "speaker": "SYSTEM", "utterance": "I have two options.", "frames": []}
+  ]
+ },
+ {
+  "dialogue_id": "TINY0005.json",
+  "services": [],
+  "turns": [
+   {"turn_id": "0", "speaker": "USER", "utterance": "Thanks, goodbye.", "frames": []},
+   {"turn_id": "1", "speaker": "SYSTEM", "utterance": "Goodbye.", "frames": []}
+  ]
+ }
+]

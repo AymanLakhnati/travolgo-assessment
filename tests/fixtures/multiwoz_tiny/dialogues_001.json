@@ -1,0 +1,44 @@
+[
+ {
+  "dialogue_id": "TINY0001.json",
+  "services": ["hotel"],
+  "turns": [
+   {"turn_id": "0", "speaker": "USER", "utterance": "Hello, can you help me plan a trip?", "frames": [
+    {"service": "restaurant", "slots": [], "state": {"active_intent": "NONE", "requested_slots": [], "slot_values": {}}},
+    {"service": "hotel", "slots": [], "state": {"active_intent": "NONE", "requested_slots": [], "slot_values": {}}}
+   ]},
+   {"turn_id": "1", "speaker": "SYSTEM", "utterance": "Of course. What do you need?", "frames": []},
+   {"turn_id": "2", "speaker": "USER", "utterance": "A cheap place to stay in the east.", "frames": [
+    {"service": "restaurant", "slots": [], "state": {"active_intent": "NONE", "requested_slots": [], "slot_values": {}}},
+    {"service": "hotel", "slots": [], "state": {"active_intent": "find_hotel", "requested_slots": [], "slot_values": {"hotel-pricerange": ["cheap"], "hotel-area": ["east"]}}}
+   ]},
+   {"turn_id": "3", "speaker": "SYSTEM", "utterance": "The Paper Lantern is available. Shall I book it?", "frames": []},
+   {"turn_id": "4", "speaker": "USER", "utterance": "Yes, for 2 people from Monday.", "frames": [
+    {"service": "restaurant", "slots": [], "state": {"active_intent": "NONE", "requested_slots": [], "slot_values": {}}},
+    {"service": "hotel", "slots": [], "state": {"active_intent": "book_hotel", "requested_slots": [], "slot_values": {"hotel-bookpeople": ["2"], "hotel-bookday": ["monday"], "hotel-pricerange": ["cheap"], "hotel-area": ["east"], "hotel-name": ["paper lantern", "the paper lantern"]}}}
+   ]},
+   {"turn_id": "5", "speaker": "SYSTEM", "utterance": "Booked. Your reference is XYZ123.", "frames": []}
+  ]
+ },
+ {
+  "dialogue_id": "TINY0002.json",
+  "services": ["hotel", "train"],
+  "turns": [
+   {"turn_id": "0", "speaker": "USER", "utterance": "I need a hotel and a train.", "frames": [
+    {"service": "hotel", "slots": [], "state": {"active_intent": "find_hotel", "requested_slots": [], "slot_values": {"hotel-type": ["hotel"]}}},
+    {"service": "train", "slots": [], "state": {"active_intent": "find_train", "requested_slots": [], "slot_values": {"train-day": ["friday"]}}}
+   ]},
+   {"turn_id": "1", "speaker": "SYSTEM", "utterance": "Sure.", "frames": []}
+  ]
+ },
+ {
+  "dialogue_id": "TINY0003.json",
+  "services": ["restaurant"],
+  "turns": [
+   {"turn_id": "0", "speaker": "USER", "utterance": "Find me somewhere to eat.", "frames": [
+    {"service": "restaurant", "slots": [], "state": {"active_intent": "find_restaurant", "requested_slots": [], "slot_values": {}}}
+   ]},
+   {"turn_id": "1", "speaker": "SYSTEM", "utterance": "Sure.", "frames": []}
+  ]
+ }
+]

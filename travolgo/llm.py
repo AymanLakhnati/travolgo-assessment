@@ -9,7 +9,6 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .data import read_jsonl
 from .prompt import EXAMPLES, SYSTEM_PROMPT, USER_TEMPLATE, build_messages, parse_output
 
 
@@ -133,19 +132,23 @@ def load_done(path: Path, expected_hash: str) -> dict:
     path = Path(path)
     if not path.exists():
         return {}
-    text = path.read_text(encoding="utf-8")
-    if text and not text.endswith("\n"):
-        # An interrupted write leaves a partial last line; drop only that line.
-        text = text[: text.rfind("\n") + 1]
-        path.write_text(text, encoding="utf-8", newline="\n")
+    # An interrupted write leaves a partial last line, possibly cut inside a
+    # character, so cut at the last newline before decoding.
+    data = path.read_bytes()
+    complete = data[: data.rfind(b"\n") + 1]
     done = {}
-    for row in read_jsonl(path):
+    for line in complete.decode("utf-8").split("\n"):
+        if not line.strip():
+            continue
+        row = json.loads(line)
         if row["config_hash"] != expected_hash:
             raise RuntimeError(f"{path.name} was produced by config {row['config_hash']}, "
                                f"not {expected_hash}; move it aside instead of mixing runs")
         if row["key"] in done:
             raise RuntimeError(f"{path.name}: duplicate key {row['key']}")
         done[row["key"]] = row
+    if complete != data:  # drop the partial line only once the file is accepted
+        path.write_bytes(complete)
     return done
 
 
