@@ -40,10 +40,12 @@ class LlamaServer:
     """Context manager around `llama-server`, bound to localhost only."""
 
     def __init__(self, binary_dir: Path, model: Path, args: list[str], port: int, log: Path):
-        self.binary = Path(binary_dir) / "llama-server.exe"
+        # Absolute paths: the server is started with its own directory as cwd.
+        binary_dir = Path(binary_dir).resolve()
+        self.binary = binary_dir / "llama-server.exe"
         if not self.binary.exists():
-            self.binary = Path(binary_dir) / "llama-server"
-        self.model = Path(model)
+            self.binary = binary_dir / "llama-server"
+        self.model = Path(model).resolve()
         self.args = list(args)
         self.port = port
         self.log = Path(log)

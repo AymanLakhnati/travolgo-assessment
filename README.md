@@ -39,7 +39,7 @@ The same 200 turns, five seeds per condition:
 
 ## Reproduce
 
-### 1. Replay every table from saved predictions (any OS, no GPU, no network)
+### 1. Replay every table from saved predictions (any OS, no GPU, offline once dependencies are installed)
 
 ```bash
 python -m venv .venv && . .venv/bin/activate      # Windows Git Bash: . .venv/Scripts/activate

@@ -22,6 +22,22 @@ def keys():
     return all_keys, sample
 
 
+# --- server wrapper --------------------------------------------------------
+
+
+def test_server_paths_are_absolute_when_given_relative_ones(tmp_path, monkeypatch):
+    """Popen runs with cwd=binary.parent, so relative paths must be resolved up front."""
+    for name in ("bin/llama-server", "models/model.gguf"):
+        path = tmp_path / name
+        path.parent.mkdir(exist_ok=True)
+        path.write_bytes(b"")
+    monkeypatch.chdir(tmp_path)
+    server = llm.LlamaServer(Path("bin"), Path("models/model.gguf"), [], 8151, Path("server.log"))
+    monkeypatch.chdir(tmp_path / "bin")
+    assert server.binary.is_absolute() and server.binary.is_file()
+    assert server.model.is_absolute() and server.model.is_file()
+
+
 # --- experiment plan -------------------------------------------------------
 
 

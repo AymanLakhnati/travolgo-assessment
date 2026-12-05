@@ -51,7 +51,8 @@ PART3 = [
             "grammar and sampling settings; a change makes saved predictions stale until a fresh run is committed. "
             "Here <font face='Courier'>make_tables.py --check</font> compares those pins, re-parses every saved "
             "output and recomputes every number, a unit test pins the rendered requests, and the included CI "
-            "workflow runs both (not yet run on GitHub). Re-running the model needs a GPU runner.",
+            "workflow is configured to run the tests and this check on every push and pull request. Re-running "
+            "the model needs a GPU runner.",
             "<b>Compare paired, with a noise allowance.</b> Run old and new on the same turns, greedy or "
             "averaged over several seeds (single sampled runs here span {a_min} to {a_max} joint accuracy on 200 "
             "turns). Bootstrap the difference by dialogue and block the merge if its lower bound falls below an "
