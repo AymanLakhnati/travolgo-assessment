@@ -1,0 +1,29 @@
+{
+  "upstream": "https://github.com/budzianowski/multiwoz",
+  "commit": "fe0c8e65cfcd8462bd33c86e35f21addc84ca82b",
+  "license": "MIT (see data/LICENSE.multiwoz)",
+  "source_sha256": {
+    "test/dialogues_001.json": "d6f43876cf130fdb2dfa8f96bc056b0995354137f02122e004925d01264ed386",
+    "test/dialogues_002.json": "89af95d8f596a448e733d59b31be78f1dd1632eddd99d5cb298a3fcb1ac9d185",
+    "dev/dialogues_001.json": "e7ddb563e4da5766ea820cc826dead77e7ca219c19b761e218d62d9c999a252e",
+    "dev/dialogues_002.json": "ede6a2c17fd6c5846214b8cabc1ef8f7cc8be01cfbacaa162bcafec9e87724e9"
+  },
+  "splits": {
+    "dev": {
+      "dialogues": 61,
+      "user_turns": 313,
+      "empty_state_turns": 2,
+      "sha256": "f9d6efda2bbfa37416ed4ccb6723619deeed5b8efc55332af100042063825fee"
+    },
+    "test": {
+      "dialogues": 71,
+      "user_turns": 399,
+      "empty_state_turns": 1,
+      "sha256": "86165ae9bda87988a0c36ac5cc239078680b306becfe52c396507f1f8c85cd94"
+    }
+  },
+  "repeat_sample": {
+    "seed": 20261205,
+    "size": 200
+  }
+}

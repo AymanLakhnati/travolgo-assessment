@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-05T10:54:10Z",
+  "dev_turns": 8,
+  "same_seed_identical": 8,
+  "different_seed_identical": 4,
+  "greedy_different_seed_identical": 8,
+  "grammar_parsed": 8,
+  "grammar_compact": 8,
+  "grammar_example": "{\"area\":\"north\",\"pricerange\":\"moderate\",\"internet\":\"yes\"}"
+}
