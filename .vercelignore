@@ -1,0 +1,4 @@
+# Upload only the static explorer; the report and the rest of the repository stay out.
+/*
+!/vercel.json
+!/explorer

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="A replay of recorded results: a rules baseline against a small local language model on hotel dialogue state tracking.">
+<title>Hotel state tracking replay</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" id="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <p class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span><b>Slot by slot</b> <span class="brand-sub">Replay of recorded local results</span></span></p>
+  <nav aria-label="Views">
+    <a data-view="finding" href="#view=finding">Finding</a>
+    <a data-view="compare" href="#view=compare">Compare</a>
+    <a data-view="evidence" href="#view=evidence">Evidence</a>
+    <a data-view="method" href="#view=method">Method</a>
+  </nav>
+  <button type="button" class="copy-link" id="copy-link">Copy link</button>
+</header>
+<main id="main" tabindex="-1">
+  <noscript><div class="page-head"><h1>This explorer needs JavaScript.</h1><p>It reads recorded results from a local data file and runs no model.</p></div></noscript>
+</main>
+<footer class="colophon">
+  <p>A replay of recorded results. No model runs in this page and nothing is sent anywhere.</p>
+  <p>Dialogue excerpts from MultiWOZ, MIT licence, &copy; Pawe&#322; Budzianowski (<a href="LICENSE.multiwoz.txt">licence</a>). Qwen instruct model (Apache-2.0), run locally with llama.cpp (MIT).</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="dom.js"></script>
+<script src="charts.js"></script>
+<script src="view-finding.js"></script>
+<script src="view-compare.js"></script>
+<script src="view-evidence.js"></script>
+<script src="view-method.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -23,3 +23,13 @@ jobs:
         run: python -m pytest -q
       - name: Check result tables against checked-in predictions
         run: python scripts/make_tables.py --check
+      - name: Check explorer data against checked-in results
+        run: python scripts/export_explorer.py --check
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run explorer logic tests
+        run: node --test tests/js/*.test.js
+      - name: Rebuild the report
+        run: python scripts/build_report.py

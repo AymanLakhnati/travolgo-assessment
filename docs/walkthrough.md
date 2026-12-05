@@ -62,3 +62,20 @@ train, so its dev score overstates what it does on test.
 - Two changes after the freeze commit touched shared code while the run was in
   progress (a code-fence parsing bug and a resume bug found by tests). Neither
   alters any saved parse; replay verifies that.
+
+## 9. Showing it live (about two minutes)
+Explorer: <https://hotel-state-lab.vercel.app/> (a replay; locally, open
+`explorer/dist/index.html`).
+
+1. First screen: the headline gap on all test turns, then the stability panel.
+   Say that the two use different bases (one run on every turn; five runs on the
+   repeated sample).
+2. [Same turn, five seeds](https://hotel-state-lab.vercel.app/#view=evidence&case=SNG0775.json~0&panel=seeds&hl=pricerange):
+   greedy repeats one answer, sampling sometimes adds a price nobody mentioned.
+3. [Forgetting](https://hotel-state-lab.vercel.app/#view=evidence&case=SNG01884.json~6&hl=area):
+   sampled run 1 drops earlier values on a closing thank-you. Other seeds keep
+   more, so present it as one run.
+4. [Grammar failure](https://hotel-state-lab.vercel.app/#view=evidence&case=SNG0933.json~0&panel=seeds&hl=parking):
+   the fixed key order blocks parking once internet is written (post-hoc).
+5. Compare view: a point on the turn-depth chart opens the turns that system did
+   not get fully right at that depth. Method view: scope, audit and limitations.
